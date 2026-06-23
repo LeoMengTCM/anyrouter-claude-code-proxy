@@ -1,0 +1,23 @@
+# macOS / system
+.DS_Store
+
+# Claude Code local config (may contain tokens / machine-specific paths)
+.claude/
+
+# Personal launchd plist (machine-specific absolute paths) — use anyrouter-proxy.plist template instead
+com.*.anyrouter-proxy.plist
+
+# Local-only notes / handoff / memory docs
+HANDOFF.md
+anyrouter-proxy-constraints.md
+anyrouter-cc-only-traffic.md
+apply-claude-code-enable-auto-mode.sh
+
+# Marketing / image assets (not part of the tool)
+image-cards/
+
+# Backups and scratch
+*.bak-*
+sqlite_mcp_server.db
+/tmp/anyrouter-classifier-*.json
+node_modules/
